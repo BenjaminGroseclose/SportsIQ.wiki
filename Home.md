@@ -32,7 +32,7 @@ Hosted in Azure Container Apps, with a Github Action pipeline to release wheneve
 Sports Data is collected with various sources, listed below:
 - [NBA](https://www.kaggle.com/datasets/vivovinco/2023-2024-nba-player-stats/data) (Still need to investigate more recent data)
 - NFL
-- MLB
+- [MLB](https://www.kaggle.com/datasets/vivovinco/2023-mlb-player-stats)
 - [League of Legends](https://developer.riotgames.com/apis)
 - Others?
 
