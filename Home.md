@@ -21,6 +21,19 @@ Notes:
 
 ### Machine Learning
 
+A user can use our SportsIQ "AI" to answer certain questions with our various Machine Learning models. Some of the questions they can answer is:
+
+- Game Result Predictions (Betting purposes): Given an upcoming game predict who is most likely to win. 
+- League of Legends Game Predictor: As you load into a game, be able to check what your chances of winning the game is.
+- Free Agency Salary Predictor: Predict the salary of free agency in various sports.
+- NFL Draft Predictor: Attempt to predict the correct order of the draft, what teams will take what players. 2025 Draft is scheduled for mid April
+- Fantasy Sports Draft Suggestions: Give suggestions on the best players at various positions in fantasy sports
+- Fantasy Sports Lineup Suggestions: Given a set of players and a line-up provide the best in slot players for that user. 
+
+*These are dependent upon getting data for the models*
+
+Bonus: Track "success" rate. For example did our game result prediction come true. If so track that information.
+
 ## Technical Details
 
 Standard stacked architecture with a Frontend (Web / Mobile), Backend (API), NoSQL DB (DB TBD).
