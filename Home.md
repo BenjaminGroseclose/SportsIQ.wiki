@@ -19,6 +19,13 @@ Notes:
 - How much should one ranking affect the total?
 - ELO system?
 
+### Fantasy League Rankings
+
+Users can upload their fantasy league (all teams and rosters) and then ranking each teams roster based on our global ranking system. This could even be broken down my positions (QB, RB, WR, etc). Users can enter possible fantasy trades and compare if the offers are similar in value. 
+
+Notes:
+- Utilize Machine Learning model results as well as Global Rankings from users.
+
 ### Machine Learning
 
 A user can use our SportsIQ "AI" to answer certain questions with our various Machine Learning models. Some of the questions they can answer is:
