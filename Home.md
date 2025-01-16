@@ -30,7 +30,7 @@ Notes:
 
 A user can use our SportsIQ "AI" to answer certain questions with our various Machine Learning models. Some of the questions they can answer is:
 
-- Game Result Predictions (Betting purposes): Given an upcoming game predict who is most likely to win. 
+- Game Result Predictions: Given an upcoming game predict who is most likely to win. 
 - League of Legends Game Predictor: As you load into a game, be able to check what your chances of winning the game is.
 - Free Agency Salary Predictor: Predict the salary of free agency in various sports.
 - NFL Draft Predictor: Attempt to predict the correct order of the draft, what teams will take what players. 2025 Draft is scheduled for mid April
