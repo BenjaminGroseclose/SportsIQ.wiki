@@ -43,13 +43,14 @@ Bonus: Track "success" rate. For example did our game result prediction come tru
 
 ## Technical Details
 
-Standard stacked architecture with a Frontend (Web / Mobile), Backend (API), NoSQL DB (DB TBD).
+Standard stacked architecture with a Frontend (Web / Mobile), Backend (API), NoSQL MongoDB
 
 Programming Languages
-- Frontend:  Angular or React
-- Backend: Python or C#
+- Frontend:  Angular
+- Backend: Kotlin (Spring Boot)
+- Machine Learning Models: Python + TensorFlow
 
-Hosted in Azure Container Apps, with a Github Action pipeline to release whenever a release is created in Github
+Hosted in Azure Container Apps, with a GitHub Action pipeline to release whenever a release is created in GitHub
 
 Sports Data is collected with various sources, listed below:
 - [NBA](https://www.kaggle.com/datasets/vivovinco/2023-2024-nba-player-stats/data)
@@ -57,6 +58,8 @@ Sports Data is collected with various sources, listed below:
 - [MLB](https://www.kaggle.com/datasets/vivovinco/2023-mlb-player-stats)
 - [League of Legends](https://developer.riotgames.com/apis)
 - Others?
+
+Data is then import into a MongoDB database where it can be retrieved by the backend API.
 
 *Might need to investigate to get more recent data for these sources.*
 
