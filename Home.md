@@ -59,7 +59,7 @@ Sports Data is collected with various sources, listed below:
 - [League of Legends](https://developer.riotgames.com/apis)
 - Others?
 
-Data is then import into a MongoDB database where it can be retrieved by the backend API.
+Data is then import into a MongoDB database where it can be retrieved by the backend API, except for the Riot API data where data will be fetched in real time.
 
 *Might need to investigate to get more recent data for these sources.*
 
