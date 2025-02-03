@@ -9,6 +9,8 @@ Potential Inspiration: [Gridiron AI](https://gridironai.com/football/)
 ### Personal Rankings
 Given the users are on some sort of stats page users can adjust the rankings of the list by "weighting" different categories to match their preference. For example, a user might weight touchdowns higher than rushing yards, they would be able to adjust the ranking by giving the touchdown category a weight of 1.5, thus adjusting this ranking so that players with more touchdowns appear at the top of the list. This will ideally allow players to create personalize ranking lists. 
 
+Users can also create graphs easily by selected columns.
+
 Bonus: Ranking should be sharable to friends.
 
 ### Global Ranking
