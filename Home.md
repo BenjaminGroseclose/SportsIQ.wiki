@@ -26,6 +26,8 @@ Notes:
 
 Users can upload their fantasy league (all teams and rosters) and then ranking each teams roster based on our global ranking system. This could even be broken down my positions (QB, RB, WR, etc). Users can enter possible fantasy trades and compare if the offers are similar in value. 
 
+Players should be searchable (with auto complete) so that it is easier for people to find the players. List should *not* filter instead should "jump" you to their location in the list.
+
 Notes:
 - Utilize Machine Learning model results as well as Global Rankings from users.
 
