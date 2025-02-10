@@ -20,7 +20,7 @@ Users will be able to provide their input into a "global" ranking system. When u
 Notes: 
 - Do we need to account for "troll" answers?
 - How much should one ranking affect the total?
-- ELO system?
+- ELO system
 
 ### Fantasy League Rankings
 
