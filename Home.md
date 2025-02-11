@@ -41,6 +41,7 @@ A user can use our SportsIQ "AI" to answer certain questions with our various Ma
 - NFL Draft Predictor: Attempt to predict the correct order of the draft, what teams will take what players. 2025 Draft is scheduled for mid April
 - Fantasy Sports Draft Suggestions: Give suggestions on the best players at various positions in fantasy sports
 - Fantasy Sports Lineup Suggestions: Given a set of players and a line-up provide the best in slot players for that user. 
+- Cluster players into categories based on their stats (Clustering ML, kMean, kMode etc)
 
 *These are dependent upon getting data for the models*
 
