@@ -9,8 +9,7 @@ Potential Inspiration: [Gridiron AI](https://gridironai.com/football/)
 ### Personal Rankings
 Given the users are on some sort of stats page users can adjust the rankings of the list by "weighting" different categories to match their preference. For example, a user might weight touchdowns higher than rushing yards, they would be able to adjust the ranking by giving the touchdown category a weight of 1.5, thus adjusting this ranking so that players with more touchdowns appear at the top of the list. This will ideally allow players to create personalize ranking lists. 
 
-
-Bonsu:
+Bonus:
 - Can create dynamic graphs based on the respective columns on the X / Y column with a specific dataset
 - Ranking should be sharable to friends.
 
@@ -42,6 +41,7 @@ A user can use our SportsIQ "AI" to answer certain questions with our various Ma
 - Fantasy Sports Draft Suggestions: Give suggestions on the best players at various positions in fantasy sports
 - Fantasy Sports Lineup Suggestions: Given a set of players and a line-up provide the best in slot players for that user. 
 - Cluster players into categories based on their stats (Clustering ML, kMean, kMode etc)
+   - Clusters could be Shooter, Star, Big Man, etc
 
 *These are dependent upon getting data for the models*
 
@@ -52,7 +52,7 @@ Bonus: Track "success" rate. For example did our game result prediction come tru
 Standard stacked architecture with a Frontend (Web / Mobile), Backend (API), NoSQL MongoDB
 
 Programming Languages
-- Frontend:  Angular
+- Frontend: Angular
 - Backend: Kotlin (Spring Boot)
 - Machine Learning Models: Python + TensorFlow
 
