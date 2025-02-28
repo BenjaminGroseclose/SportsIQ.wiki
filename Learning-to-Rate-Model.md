@@ -4,6 +4,12 @@ Each sport will have a "Learning to Rate" model that will define the initial ran
 
 The initial value can (and will change) base on user input throughtout the season, and then after the season is complete we can reset via the learning to rate model used in the prior season. 
 
+## What is Learning to Rate
+
+Learning to rate models are used to rank various "documents" with a score based on a provided "query" (Question) This is very common in search engines where users would ask a question and Google (for example) will rank websites that best answer that question. 
+
+In my context the "documents" will be Players, and the "query" will be who is considered the "best" based on various statistical categories. I found a research paper that attempted something very similar except for NBA teams ([Paper Source](https://www.mdpi.com/2076-3417/10/17/5833))
+
 ## Technical Details
 
 *via Google*
