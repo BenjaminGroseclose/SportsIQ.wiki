@@ -6,7 +6,7 @@ The initial value can (and will change) base on user input throughtout the seaso
 
 ## Technical Details
 
-```
-3. Learning to Rank (LTR)
+*via Google*
+
+Learning to Rank (LTR)
 LTR involves training models to predict the order of items. Libraries like RankLib and frameworks incorporating models like CatBoost, XGBoost, or LightGBM are used for LTR tasks.
-```
